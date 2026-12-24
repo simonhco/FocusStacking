@@ -22,6 +22,8 @@ My set up looked like this:
 
 The results are visually represented here. As the step size increases we reach a point where adjacent frames do not have sufficient overlap. The images framed in orange begin to show some bleed-through from what is behind the furthest scales. The images framed in red show bleed-through from the fabric background, i.e. we seem to have overshot the furthest scales.
 
+Click on an image to see a full size version.
+
 | f-stop | Step size | | | | | | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
