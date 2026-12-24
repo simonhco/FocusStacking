@@ -35,8 +35,8 @@ Click on an image to see a full size version.
 
 We might be inclined to just use smaller step sizes. The downside with doing that is that is that we need a lot more images to capture the same total depth of field. The following table shows how many shots you need at each step size to go from a focal distance of 0.25m to 0.5m.
 
-| f-stop | Step size | | | | | | | | | | | |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| f-stop | Step size | | | | | | | | | |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | f2.8 | > 999 | > 999 | > 999 | 935 | 745 | 620 | 464 | 370 | 309 | 234 |
 | f4 | > 999 | > 999 | 867 | 650 | 520 | 433 | 326 | 263 | 219 | 163 |
