@@ -42,6 +42,10 @@ We might be inclined to just use smaller step sizes. The downside with doing tha
 | f8 | 647 | 518 | 432 | 325 | 263 | 219 | 163 | 130 | 108 | 81 |
 | f11 | 458 | 366 | 308 | 233 | 184 | 153 | 115 | 92 | 77 | 57 |
 
+or the visually-inclined:
+
+<img src="./NumShotsGraph.png" width="300">
+
 # Focus bracketing with flash
 The Canon R5 mark i uses electronic shutter for focus bracketing. Since flash is not supported with electronic shutter, you can't do focus bracketing with flash using the built in functionality.
 
